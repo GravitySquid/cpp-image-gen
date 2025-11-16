@@ -1,0 +1,24 @@
+[
+  {
+    "label": "Build (Debug)",
+    "command": "cmake",
+    "args": ["-S", ".", "-B", "build", "-DCMAKE_BUILD_TYPE=Debug"],
+    "use_new_terminal": true
+  },
+  {
+    "label": "Compile",
+    "command": "cmake",
+    "args": ["--build", "build"],
+    "use_new_terminal": true
+  },
+  {
+    "label": "Build & Run",
+    "command": "bash",
+    "args": [
+      "-c",
+      "cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug && cmake --build build && ./build/img-gen"
+    ],
+    "cwd": "${ZED_WORKTREE_ROOT}",
+    "use_new_terminal": true
+  }
+]

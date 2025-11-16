@@ -1,0 +1,4 @@
+build/CMakeFiles
+build/*make*
+build/*Make*
+images/output-*.ppm
